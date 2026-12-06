@@ -13,7 +13,7 @@
     "index.d.ts"
   ],
   "scripts": {
-    "test": "node test.js"
+    "test": "vitest run"
   },
   "keywords": [
     "webhook",
@@ -23,5 +23,8 @@
     "stripe"
   ],
   "author": "Deepasri Kanagaraj",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
 }
