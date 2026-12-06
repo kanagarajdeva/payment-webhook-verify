@@ -1,6 +1,6 @@
 {
   "name": "payment-webhook-verify",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Minimal webhook signature verification for payment providers",
   "repository": {
     "type": "git",
