@@ -1,0 +1,26 @@
+{
+  "name": "payment-webhook-verify",
+  "version": "0.1.1",
+  "description": "Minimal webhook signature verification for payment providers",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "webhook",
+    "payment",
+    "signature",
+    "hmac",
+    "stripe"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "payment-webhook-verify": "^0.1.0"
+  }
+}
