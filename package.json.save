@@ -1,0 +1,24 @@
+{
+  "name": "payment-webhook-verify",
+  "version": "0.1.1",
+  "description": "Minimal webhook signature verification for payment providers",
+  "repository": "https://github.com/kanagarajdeva/payment-webhook-verify.git",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "webhook",
+    "payment",
+    "signature",
+    "hmac",
+    "stripe"
+  ],
+  "author": "Deepasri Kanagaraj",
+  "license": "MIT"
+k

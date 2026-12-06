@@ -6,3 +6,4 @@ Minimal, zero-dependency webhook signature verification for payment integrations
 
 ```bash
 npm install payment-webhook-verify
+
